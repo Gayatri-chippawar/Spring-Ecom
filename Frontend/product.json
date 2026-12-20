@@ -1,0 +1,113 @@
+
+[
+  {
+    "name": "Galaxy S24 FE 5G 128GB",
+    "brand": "Samsung",
+    "description": "Samsung Galaxy S24 FE with 6.7-inch Dynamic AMOLED 2X display, Exynos 2400e processor, 50MP triple rear camera and 4700mAh battery.",
+    "price": 39999,
+    "category": "Mobile",
+    "stockQuantity": 15,
+    "releaseDate": "2024-10-03",
+    "productAvailable": true,
+    "imageName": "samsung-s24-fe.jpg"
+  },
+  {
+    "name": "iPhone 15 128GB",
+    "brand": "Apple",
+    "description": "Apple iPhone 15 featuring a 6.1-inch Super Retina XDR display, A16 Bionic chip, 48MP main camera and USB-C connectivity.",
+    "price": 54999,
+    "category": "Mobile",
+    "stockQuantity": 12,
+    "releaseDate": "2023-09-22",
+    "productAvailable": true,
+    "imageName": "iphone-15.jpg"
+  },
+  {
+    "name": "MacBook Air M2 13-inch",
+    "brand": "Apple",
+    "description": "Apple MacBook Air powered by the M2 chip with an 8-core CPU, lightweight aluminium design, Liquid Retina display and long battery life.",
+    "price": 74999,
+    "category": "Laptop",
+    "stockQuantity": 8,
+    "releaseDate": "2022-07-15",
+    "productAvailable": true,
+    "imageName": "macbook-air-m2.jpg"
+  },
+  {
+    "name": "Dell Inspiron 15 3530",
+    "brand": "Dell",
+    "description": "Dell Inspiron 15 laptop with a 15.6-inch Full HD display, Intel Core processor, comfortable keyboard and everyday productivity features.",
+    "price": 54999,
+    "category": "Laptop",
+    "stockQuantity": 10,
+    "releaseDate": "2023-06-01",
+    "productAvailable": true,
+    "imageName": "dell-inspiron.jpg"
+  },
+  {
+    "name": "WH-1000XM5 Wireless Headphones",
+    "brand": "Sony",
+    "description": "Sony wireless over-ear headphones with active noise cancellation, comfortable design, Bluetooth connectivity and high-quality audio.",
+    "price": 24990,
+    "category": "Headphone",
+    "stockQuantity": 20,
+    "releaseDate": "2022-05-20",
+    "productAvailable": true,
+    "imageName": "sony-wh1000xm5.jpg"
+  },
+  {
+    "name": "Noise Buds Uno",
+    "brand": "Noise",
+    "description": "Noise Buds Uno true wireless earbuds with Bluetooth connectivity, compact charging case, touch controls and everyday listening convenience.",
+    "price": 1499,
+    "category": "Electronics",
+    "stockQuantity": 35,
+    "releaseDate": "2024-01-15",
+    "productAvailable": true,
+    "imageName": "noise-buds-uno.jpg"
+  },
+  {
+    "name": "Galaxy Watch 6 44mm",
+    "brand": "Samsung",
+    "description": "Samsung Galaxy Watch 6 smartwatch with Super AMOLED display, fitness tracking, heart rate monitoring and Wear OS features.",
+    "price": 14999,
+    "category": "Electronics",
+    "stockQuantity": 14,
+    "releaseDate": "2023-08-11",
+    "productAvailable": true,
+    "imageName": "galaxy-watch-6.jpg"
+  },
+  {
+    "name": "Galaxy Tab S9 FE 128GB",
+    "brand": "Samsung",
+    "description": "Samsung Galaxy Tab S9 FE tablet with a 10.9-inch display, S Pen support, Exynos 1380 processor and versatile productivity features.",
+    "price": 29999,
+    "category": "Electronics",
+    "stockQuantity": 9,
+    "releaseDate": "2023-10-10",
+    "productAvailable": true,
+    "imageName": "galaxy-tab-s9-fe.jpg"
+  },
+  {
+    "name": "G502 HERO Gaming Mouse",
+    "brand": "Logitech",
+    "description": "Logitech G502 HERO wired gaming mouse with HERO 25K sensor, programmable buttons, adjustable weights and customizable RGB lighting.",
+    "price": 3499,
+    "category": "Electronics",
+    "stockQuantity": 25,
+    "releaseDate": "2018-08-30",
+    "productAvailable": true,
+    "imageName": "logitech-g502.jpg"
+  },
+  {
+    "name": "JBL Flip 6 Bluetooth Speaker",
+    "brand": "JBL",
+    "description": "JBL Flip 6 portable Bluetooth speaker with powerful sound, IP67 dust and waterproof protection and a portable design.",
+    "price": 9999,
+    "category": "Electronics",
+    "stockQuantity": 18,
+    "releaseDate": "2021-12-02",
+    "productAvailable": true,
+    "imageName": "jbl-flip-6.jpg"
+  }
+]
