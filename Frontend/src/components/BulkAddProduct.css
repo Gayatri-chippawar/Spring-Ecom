@@ -1,0 +1,91 @@
+
+.bulk-upload-page {
+    min-height: 100vh;
+    padding: 110px 20px 40px;
+    background: #f8faf9;
+}
+
+.bulk-upload-card {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 30px;
+    background: #fff;
+    border: 1px solid #dce8e0;
+    border-radius: 14px;
+}
+
+.bulk-upload-card h2 {
+    color: #198754;
+    margin-bottom: 8px;
+}
+
+.bulk-upload-card p {
+    color: #6c757d;
+    margin-bottom: 25px;
+}
+
+.upload-field {
+    margin-bottom: 22px;
+}
+
+.upload-field label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.upload-field input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cedbd2;
+    border-radius: 8px;
+}
+
+.upload-field small {
+    display: block;
+    margin-top: 7px;
+    color: #198754;
+}
+
+.upload-preview {
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #f5faf6;
+    border: 1px solid #dce8e0;
+    border-radius: 8px;
+}
+
+.upload-preview h4 {
+    font-size: 16px;
+    color: #198754;
+}
+
+.upload-preview ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.upload-preview li {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+.bulk-upload-card button {
+    width: 100%;
+    padding: 13px;
+    color: white;
+    background: #198754;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.bulk-upload-card button:hover {
+    background: #126b42;
+}
+
+.bulk-upload-card button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
